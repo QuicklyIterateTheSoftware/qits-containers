@@ -119,7 +119,7 @@
              qits-arch-rules and qits-auth-core above — so the same-string policy those three follow
              applies the day this repo consumes a newer reactor, and until then this names the
              release the mock idp arrived in. -->
-        <qits.service-mock.version>2026.1106.507</qits.service-mock.version>
+        <qits.service-mock.version>2026.1130.221817</qits.service-mock.version>
 
         <!-- The consumer pacts (qits-1149). qits-pact-consumer is the shared golden-master reader,
              released out of the same qits-integrations-quarkus train but pinned on its own: it is
@@ -143,7 +143,7 @@
              range: qits-maintenance bumps each when its consumer releases a changed pact. -->
         <qits.bootstrap-cli-pacts-qits-containers-service.version>2026.1018.185226</qits.bootstrap-cli-pacts-qits-containers-service.version>
         <qits.orchestrator-service-pacts-qits-containers-service.version>2026.1018.172917</qits.orchestrator-service-pacts-qits-containers-service.version>
-        <qits.projects-service-pacts-qits-containers-service.version>2026.1129.164003</qits.projects-service-pacts-qits-containers-service.version>
+        <qits.projects-service-pacts-qits-containers-service.version>2026.1130.182206</qits.projects-service-pacts-qits-containers-service.version>
         <qits.workspaces-service-pacts-qits-containers-service.version>2026.1130.80301</qits.workspaces-service-pacts-qits-containers-service.version>
 
         <!-- The docker layer: the spec types, the label namespace, the argv, the process runner, the
