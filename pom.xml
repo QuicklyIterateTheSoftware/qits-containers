@@ -71,7 +71,9 @@
              names the driver as a string, so a driver that moved without the rule would pass a
              build it should fail. -->
         <qits.db-core.version>2026.1107.191249</qits.db-core.version>
-        <qits.arch-rules.version>2026.1113.14706</qits.arch-rules.version>
+        <!-- The v7 id generator, qits-2910. -->
+        <qits.id-core.version>2026.1130.202517</qits.id-core.version>
+        <qits.arch-rules.version>2026.1130.202517</qits.arch-rules.version>
 
         <!-- Machine identity, released out of the same libs/qits-integrations-quarkus train. It is
              the fourth platform jar this repo takes and the one AGENTS.md's "nothing else may
@@ -267,6 +269,12 @@
                 <groupId>${project.groupId}</groupId>
                 <artifactId>qits-db-core</artifactId>
                 <version>${qits.db-core.version}</version>
+            </dependency>
+            <dependency>
+                <!-- Ids.newId(): time-ordered UUID v7 minting (qits-2910). -->
+                <groupId>${project.groupId}</groupId>
+                <artifactId>qits-id-core</artifactId>
+                <version>${qits.id-core.version}</version>
             </dependency>
             <dependency>
                 <groupId>${project.groupId}</groupId>

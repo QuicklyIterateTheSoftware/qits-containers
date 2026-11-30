@@ -15,6 +15,7 @@ import eu.wohlben.qits.containers.persistence.CtContainerRepository;
 import eu.wohlben.qits.containers.persistence.CtVolumeRepository;
 import eu.wohlben.qits.containers.spec.ContainerLabels;
 import eu.wohlben.qits.db.DbRetry;
+import eu.wohlben.qits.id.Ids;
 import io.quarkus.narayana.jta.QuarkusTransaction;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
@@ -484,7 +485,7 @@ public class ContainerRegistry {
     Step step;
     if (created) {
       row = new CtContainer();
-      row.id = UUID.randomUUID();
+      row.id = Ids.newId();
       row.owner = owner;
       row.workload = workload;
       row.ownerRef = ownerRef;
@@ -626,7 +627,7 @@ public class ContainerRegistry {
     boolean fresh = row == null;
     if (fresh) {
       row = new CtVolume();
-      row.id = UUID.randomUUID();
+      row.id = Ids.newId();
       row.owner = owner;
       row.name = name;
       row.createdAt = now;
@@ -975,7 +976,7 @@ public class ContainerRegistry {
               boolean fresh = row == null;
               if (fresh) {
                 row = new CtVolume();
-                row.id = UUID.randomUUID();
+                row.id = Ids.newId();
                 row.owner = owner;
                 row.name = name;
                 row.createdAt = clock.instant();

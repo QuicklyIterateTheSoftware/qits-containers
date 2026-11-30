@@ -6,6 +6,7 @@ import com.tngtech.archunit.junit.ArchTest;
 import com.tngtech.archunit.junit.ArchTests;
 import eu.wohlben.qits.archrules.CausationRowRules;
 import eu.wohlben.qits.archrules.HttpClientRules;
+import eu.wohlben.qits.archrules.IdRules;
 
 /**
  * The platform's shared ArchUnit rules over this component's classes. Today that is the
@@ -33,4 +34,7 @@ class ArchRulesTest {
   @ArchTest static final ArchTests CAUSATION = ArchTests.in(CausationRowRules.class);
 
   @ArchTest static final ArchTests HTTP_CLIENTS = ArchTests.in(HttpClientRules.class);
+
+  /** {@link IdRules} (qits-2910): minted ids go through {@code Ids.newId()}, never a bare v4. */
+  @ArchTest static final ArchTests IDS = ArchTests.in(IdRules.class);
 }

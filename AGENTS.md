@@ -213,6 +213,9 @@ exempt, including the ones that "cannot" block.
   so `findLiveByContainerName` is the only shape that question has: a plain one could settle an
   observation onto a row deleted a week ago while the container it describes belongs to the row
   running now.
+- New ids are UUIDv7: mint them with `eu.wohlben.qits.id.Ids.newId()`; a SQL backfill that mints
+  ids uses `uuidv7()`. `UUID.randomUUID()` only for secrets, nonces or kept prefixes, under
+  `@RandomUuid` (qits-2910).
 
 ## Identity in the suite and in dev mode (epic qits-543, qits-1361)
 

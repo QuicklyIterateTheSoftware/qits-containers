@@ -70,6 +70,11 @@
             <artifactId>qits-db-core</artifactId>
         </dependency>
         <dependency>
+            <!-- Ids.newId(): mints every row id in ContainerRegistry (qits-2910). -->
+            <groupId>${project.groupId}</groupId>
+            <artifactId>qits-id-core</artifactId>
+        </dependency>
+        <dependency>
             <!-- The causation persistence trio — CausedRow, CausationStamp, @Uncaused — which every
                  entity here has to decide about and ArchRulesTest makes mandatory. Three
                  jakarta-persistence-shaped types with no publish, no subscribe and no wire in them,
