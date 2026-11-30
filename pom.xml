@@ -72,7 +72,7 @@
              build it should fail. -->
         <qits.db-core.version>2026.1107.191249</qits.db-core.version>
         <!-- The v7 id generator, qits-2910. -->
-        <qits.id-core.version>2026.1130.202517</qits.id-core.version>
+        <qits.id-core.version>2026.1130.221817</qits.id-core.version>
         <qits.arch-rules.version>2026.1130.202517</qits.arch-rules.version>
 
         <!-- Machine identity, released out of the same libs/qits-integrations-quarkus train. It is
